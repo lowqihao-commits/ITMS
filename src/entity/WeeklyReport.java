@@ -5,6 +5,7 @@ public class WeeklyReport {
     private String activitySummary;
     private String reviewStatus;
     private String feedbackNote;
+    //Use Integer as scoring individual reports is optional. (Integer value can be null while int cannot)
     private Integer score;
     private boolean isRevision;
 
